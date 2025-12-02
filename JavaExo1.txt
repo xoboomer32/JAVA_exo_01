@@ -1,0 +1,10 @@
+exo1:
+ecrire un prog qui demande un nombre entier a un utilisateur et affiche si elle est pair ou impair
+
+exo2:
+le prog demande 2 entiers a l'utilisateur et affiche le plus grand des 2
+
+exo3: classification d'age
+demande l'age de l'utilisateur et affiche: . "Efant" si age < 12
+					   . "Adolescant" si 12 <= age <= 17
+					   . "Adulte" si age > 18

@@ -1,0 +1,8 @@
+Collection
+demande a l'utilisateur d'entrer des noms (jusqu'a ce qu'il tape "stop") puis affiche tout les noms enregistre dans une liste
+
+exo2: Suppression de doublon (set())
+demande a l'utilisateur d'entrer une serie de mots, stock les dans une Set <String> pour supprimer des doublons puis affiche la collection
+
+exo3: frequence des mots Map <String, Integer>
+demande a l'utilisateur de saisir une phrase puis utilise une map qui utilise une cle de type string et de valeur de type int pour afficher combien de fois chaque mot apparait

@@ -1,0 +1,9 @@
+Exercice de boucle
+Exo1: Table de multiplication
+Affiche la table de multiplication de 1 a 10 d'un nombre saisie par l'utilisateur
+
+Exo2: Somme des N premiers entiers
+demande un nombre N a l'utilisateur et affiche la somme des N premiers entiers
+
+Exo3: compter les voyelles
+Demande une phrase a l'utilisateur et compte le nombre de voyelles
